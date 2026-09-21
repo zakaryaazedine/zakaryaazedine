@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Manrope&size=50&weight=800&center=true&vCenter=true&width=1000&height=150&duration=4000&color=ffffff&lines=ZAKARYA+AZE-DINE.;ML+%2F+AI+ENGINEERING+STUDENT.;PROBLEM SOLVER." />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Manrope&size=50&weight=800&center=true&vCenter=true&width=1000&height=150&duration=4000&color=ffffff&lines=ZAKARYA+AZE-DINE.;ML+%2F+AI+ENGINEERING+STUDENT." />
 </div>
 
 <div align="center">
